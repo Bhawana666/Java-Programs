@@ -1,0 +1,12 @@
+JDK (java development kit)
+  JRE(java RUntime Environment)
+    JVM(java virtual machine)
+      Byte code (independent platform)
+
+      Conventions (different naming)
+      1. pascal convention
+         new word captal letter
+         Example : Bca Class Bhawana
+      2. camel case convention
+         first word can be small but the second word will be      
+         Example : bca Class Bhawana
